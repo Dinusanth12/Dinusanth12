@@ -25,17 +25,20 @@ for Summer 2027 internships in software engineering, quant development and tradi
   Black-Scholes, binomial and Monte Carlo pricing with live Greeks and 3D pricing surfaces.
 - **[World Cup 2026 Predictor](https://github.com/Dinusanth12/world-cup-2026-predictor)**: Elo,
   Dixon-Coles goal models and calibrated team signals, with walk-forward backtests.
+- **Market Radar** (private): a stock and ETF watcher on GitHub Actions that sorts five stocks and 24 ETFs
+  by return per unit of risk, with efficient frontiers and an out-of-sample check, plus a paper trader that
+  places RSI(2) pullback trades on an Alpaca paper account when I reply yes from my phone. Private because
+  market data is licensed for personal use.
 - **NexLane** (private): builds a hosted demo website for a local business, then runs a guardrailed
   outreach engine that delivers it.
 
 ### Tools I use every week
 
-- **[job-radar](https://github.com/Dinusanth12/job-radar)**: watches company job boards for
-  internships and new-grad roles and posts new matches to a list and an RSS feed, on GitHub Actions.
-- **[spend-lens](https://github.com/Dinusanth12/spend-lens)**: turns a bank CSV export into a
-  one-page spending report, run locally.
-- **[invoicer](https://github.com/Dinusanth12/invoicer)**: numbered invoices, a paid and unpaid
-  ledger and one-page PDFs from the command line.
+<!-- tools:start -->
+- **[job-radar](https://github.com/Dinusanth12/job-radar)**: Watches company job boards (Greenhouse, Lever, Ashby) for internships and new-grad roles, then posts new matches to a Markdown list and an RSS feed every six hours. Runs on GitHub Actions, no server.
+- **[invoicer](https://github.com/Dinusanth12/invoicer)**: Command-line invoicing for freelancers: numbered invoices, a paid and unpaid ledger, and clean one-page PDFs from two small config files.
+- **[spend-lens](https://github.com/Dinusanth12/spend-lens)**: Turns a bank CSV export into a one-page spending report: categories, repeating charges and month-over-month changes. Runs on your own computer, so statements never leave it.
+<!-- tools:end -->
 
 ### Where I've shipped
 
