@@ -13,6 +13,12 @@ for Summer 2027 internships in software engineering, quant development and tradi
   Day, New Year's resolutions and earnings surprises move stocks and ETFs. Market-model event studies
   with placebo nulls and false discovery control, refreshed after every US close.
   [Live report](https://dinusanth12.github.io/market-events-lab/)
+- **[Options Lab](https://github.com/Dinusanth12/options-lab)**: options pricing in the browser. Black-Scholes,
+  the Greeks, an implied volatility solver and payoff charts for 12 multi-leg strategies, tested against the
+  worked examples in Hull. [Try it](https://dinusanth12.github.io/options-lab/)
+- **[Order Book Lab](https://github.com/Dinusanth12/orderbook-lab)**: a limit order book and matching engine
+  with a market-making game on top. Quote against informed and noise traders and learn adverse selection the
+  hard way. [Play it](https://dinusanth12.github.io/orderbook-lab/)
 - **[Quant Backtester](https://github.com/Dinusanth12/quant-backtester)**: modular ETF and equity
   backtesting framework with plug-in strategies, config-driven runs and a full risk-analytics suite.
 - **[Options Trading Platform](https://github.com/Dinusanth12/enterprise-options-trading-platform)**:
@@ -43,7 +49,7 @@ for Summer 2027 internships in software engineering, quant development and tradi
 - **Youth Volunteer Engagement Network**, Founder and Executive Director (2023 to now): built a
   nonprofit from zero to 28 active members.
 
-**Stack:** Python, C++, Java, SQL, FastAPI, Spring Boot, Docker, CI/CD, NumPy, pandas
+**Stack:** Python, JavaScript, C++, Java, SQL, FastAPI, Spring Boot, Docker, CI/CD, NumPy, pandas
 
 [Portfolio](https://dinusanth-portfolio.vercel.app) ·
 [LinkedIn](https://www.linkedin.com/in/dinusanth-surendran/) ·
