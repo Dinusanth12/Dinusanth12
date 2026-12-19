@@ -17,8 +17,19 @@ for Summer 2027 internships in software engineering, quant development and tradi
   backtesting framework with plug-in strategies, config-driven runs and a full risk-analytics suite.
 - **[Options Trading Platform](https://github.com/Dinusanth12/enterprise-options-trading-platform)**:
   Black-Scholes, binomial and Monte Carlo pricing with live Greeks and 3D pricing surfaces.
+- **[World Cup 2026 Predictor](https://github.com/Dinusanth12/world-cup-2026-predictor)**: Elo,
+  Dixon-Coles goal models and calibrated team signals, with walk-forward backtests.
 - **NexLane** (private): builds a hosted demo website for a local business, then runs a guardrailed
   outreach engine that delivers it.
+
+### Tools I use every week
+
+- **[job-radar](https://github.com/Dinusanth12/job-radar)**: watches company job boards for
+  internships and new-grad roles and posts new matches to a list and an RSS feed, on GitHub Actions.
+- **[spend-lens](https://github.com/Dinusanth12/spend-lens)**: turns a bank CSV export into a
+  one-page spending report, run locally.
+- **[invoicer](https://github.com/Dinusanth12/invoicer)**: numbered invoices, a paid and unpaid
+  ledger and one-page PDFs from the command line.
 
 ### Where I've shipped
 
