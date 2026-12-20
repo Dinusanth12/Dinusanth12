@@ -1,0 +1,64 @@
+# LinkedIn posts with a yes button, the same way the paper trades work.
+# Tuesday mornings: draft at most one post (a project launch or a research finding) with a
+# picture, and open an issue asking for a yes. A yes from the owner on that issue, typed or
+# tapped on the ARC phone push, publishes it through LinkedIn's official API. Nothing is
+# posted without that yes.
+name: linkedin
+
+on:
+  schedule:
+    - cron: "17 14 * * 2"
+  workflow_dispatch:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: linkedin
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    if: github.event_name != 'issue_comment'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test the scripts
+        run: python -m unittest discover -s tests -v
+      - name: Draft a post and ask for a yes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python scripts/linkedin_draft.py --propose
+
+  post:
+    if: >-
+      github.event_name == 'issue_comment' &&
+      contains(github.event.issue.labels.*.name, 'linkedin-post') &&
+      github.event.comment.user.login == 'Dinusanth12'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publish or drop the draft
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_AUTHOR_URN: ${{ secrets.LINKEDIN_AUTHOR_URN }}
+          LINKEDIN_VERSION: ${{ vars.LINKEDIN_VERSION }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python scripts/linkedin_post.py
