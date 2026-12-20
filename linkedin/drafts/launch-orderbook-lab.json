@@ -2,7 +2,7 @@
  "id": "launch-orderbook-lab",
  "kind": "launch",
  "title": "Order Book Lab",
- "text": "I built Order Book Lab. A limit order book, matching engine and market-making game that runs in the browser.\n\nIt's live, so you can try it right now: https://dinusanth12.github.io/orderbook-lab/\n\nThe code is on GitHub: https://github.com/Dinusanth12/orderbook-lab\n\n#JavaScript #QuantFinance",
+ "text": "I built Order Book Lab. A limit order book, matching engine and market-making game that runs in the browser.\n\nIt's live, so you can try it right now: https://dinusanth12.github.io/orderbook-lab/\n\nThe code is on GitHub: https://github.com/Dinusanth12/orderbook-lab\n\nI also wrote a short tour of how it works: https://dinusanth12.github.io/projects/orderbook-lab/\n\n#JavaScript #QuantFinance",
  "alt": "Order Book Lab, a project by Dinusanth Surendran",
  "image": "linkedin/media/launch-orderbook-lab.png",
  "picture": "screenshot"
