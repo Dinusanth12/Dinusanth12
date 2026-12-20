@@ -38,6 +38,7 @@ LABEL = "linkedin-post"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "linkedin")
 STATE = os.path.join(DIR, "state.json")
+PAUSE = os.path.join(DIR, "PAUSED")        # present = no new drafts (his "wait on the linkedin posts")
 PORTFOLIO = "https://dinusanth12.github.io/"
 INSIGHT_REPO = "market-events-lab"
 SKIP = {"dinusanth12", "dinusanth12.github.io", "portfolio-website", "code-sync", "inbox-to-insights", "spotify"}
@@ -253,6 +254,9 @@ def main(argv=None):
     except Exception as exc:
         print(f"no insight source this run: {exc}")
         readme = ""
+    if os.path.exists(PAUSE):
+        print("drafting is paused (linkedin/PAUSED); delete that file to resume")
+        return 0
     state = load_state()
     draft = next_draft(state, repos, readme, lambda name: http_ok(PORTFOLIO + f"projects/{name}/"))
     if not draft:
