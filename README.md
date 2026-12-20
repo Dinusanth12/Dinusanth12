@@ -22,15 +22,17 @@ for Summer 2027 internships in software engineering, quant development and tradi
 - **[Quant Backtester](https://github.com/Dinusanth12/quant-backtester)**: modular ETF and equity
   backtesting framework with plug-in strategies, config-driven runs and a full risk-analytics suite.
 - **[Options Trading Platform](https://github.com/Dinusanth12/enterprise-options-trading-platform)**:
-  Black-Scholes, binomial and Monte Carlo pricing with live Greeks and 3D pricing surfaces.
+  Black-Scholes, binomial and Monte Carlo pricing with every Greek and 3D price surfaces, behind a FastAPI
+  backend, with 91 tests on the models.
 - **[World Cup 2026 Predictor](https://github.com/Dinusanth12/world-cup-2026-predictor)**: Elo,
   Dixon-Coles goal models and calibrated team signals, with walk-forward backtests.
-- **Market Radar** (private): a stock and ETF watcher on GitHub Actions that sorts five stocks and 24 ETFs
-  by return per unit of risk, with efficient frontiers and an out-of-sample check, plus a paper trader that
-  places RSI(2) pullback trades on an Alpaca paper account when I reply yes from my phone. Private because
-  market data is licensed for personal use.
-- **NexLane** (private): builds a hosted demo website for a local business, then runs a guardrailed
-  outreach engine that delivers it.
+- **Market Radar** (private): a stock and ETF watcher on GitHub Actions that follows Berkshire Hathaway and
+  the nine largest stocks in its 13F, checks each against Berkshire's published buying rules straight from SEC
+  filings, and sorts everything by return per unit of risk. A paper trader places RSI(2) pullback trades on an
+  Alpaca paper account when I reply yes from my phone. Private because market data is licensed for personal
+  use. [How it works](https://dinusanth12.github.io/projects/market-radar/)
+- **NexLane**: websites for local businesses, each shown to the owner as a working draft before they decide.
+  [Sample sites](https://dinusanth12.github.io/nexlane/)
 
 ### Tools I use every week
 
