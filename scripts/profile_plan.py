@@ -29,7 +29,7 @@ USER = "Dinusanth12"
 REPO = f"{USER}/{USER}"
 LABEL = "profile-update"
 MAX_PINS = 6
-SKIP = {"dinusanth12", "code-sync", "inbox-to-insights", "spotify"}
+SKIP = {"dinusanth12", "dinusanth12.github.io", "code-sync", "inbox-to-insights", "spotify"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REV_MARK = "<!-- profile-rev -->"
 # Words that read as filler on a profile. A hit fails the check, so the bio stays plain.

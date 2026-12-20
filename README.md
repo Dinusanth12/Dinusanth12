@@ -54,6 +54,7 @@ for Summer 2027 internships in software engineering, quant development and tradi
 
 **Stack:** Python, JavaScript, C++, Java, SQL, FastAPI, Spring Boot, Docker, CI/CD, NumPy, pandas
 
-[Portfolio](https://dinusanth-portfolio.vercel.app) ·
+[Portfolio](https://dinusanth12.github.io/) ·
+[How my projects work](https://dinusanth12.github.io/projects/) ·
 [LinkedIn](https://www.linkedin.com/in/dinusanth-surendran/) ·
 [Email](mailto:surendrd@mcmaster.ca)

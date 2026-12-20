@@ -12,7 +12,7 @@ import urllib.request
 
 USER = "Dinusanth12"
 START, END = "<!-- tools:start -->", "<!-- tools:end -->"
-SKIP = {"dinusanth12", "portfolio-website", "code-sync", "inbox-to-insights", "spotify"}
+SKIP = {"dinusanth12", "dinusanth12.github.io", "portfolio-website", "code-sync", "inbox-to-insights", "spotify"}
 README = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "README.md")
 
 
