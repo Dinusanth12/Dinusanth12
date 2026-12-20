@@ -3,7 +3,7 @@
 **I build systems that run themselves.**
 
 Software developer in Toronto and Automation Systems Engineering Technology student at McMaster
-University (graduating April 2028). Most recently on RBC Capital Markets' Quantitative Technology
+University (graduating April 2029). Most recently on RBC Capital Markets' Quantitative Technology
 Services team, building deployment automation for electronic market-making infrastructure. Looking
 for Summer 2027 internships in software engineering, quant development and trading technology.
 
