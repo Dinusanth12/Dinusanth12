@@ -1,5 +1,7 @@
-# Rebuilds the "Tools I use every week" list in README.md from the public repos every night,
-# so a new project shows up on the profile without a hand edit.
+# Every night: rebuild the "Tools I use every week" list from the public repos, then build the
+# bio and pinned-repo plan from profile.json, test it, and if it differs from the live profile,
+# open one issue asking for a yes. ARC applies an approved plan from the owner's laptop, because
+# GitHub has no API for pins. A failed test stops the run before anything is proposed.
 name: Refresh profile from GitHub
 
 on:
@@ -9,15 +11,23 @@ on:
 
 permissions:
   contents: write
+  issues: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: false
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Test the scripts
+        run: python -m unittest discover -s tests -v
       - name: Rebuild the list
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -31,3 +41,7 @@ jobs:
           git commit -m "Refresh tools from GitHub"
           git pull --rebase -q
           git push
+      - name: Test the bio and pins, then ask for a yes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/profile_plan.py --propose

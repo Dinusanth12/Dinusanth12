@@ -1,0 +1,11 @@
+{
+  "bio": "Automation Systems Engineering Technology at McMaster. I build systems that run themselves: quant labs, trading sims, job bots. Open to Summer 2027 internships.",
+  "pins": [
+    "options-lab",
+    "orderbook-lab",
+    "market-events-lab",
+    "world-cup-2026-predictor",
+    "job-radar",
+    "quant-backtester"
+  ]
+}
