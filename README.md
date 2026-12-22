@@ -41,6 +41,7 @@ for Summer 2027 internships in software engineering, quant development and tradi
 - **[big-nights](https://github.com/Dinusanth12/big-nights)**: A Liverpool and Barcelona fan's scouting room: player files, seven Champions League finals and Liverpool 2015/16, from StatsBomb open data. [Live](https://dinusanth12.github.io/big-nights/)
 - **[invoicer](https://github.com/Dinusanth12/invoicer)**: Command-line invoicing for freelancers: numbered invoices, a paid and unpaid ledger, and clean one-page PDFs from two small config files.
 - **[spend-lens](https://github.com/Dinusanth12/spend-lens)**: Turns a bank CSV export into a one-page spending report: categories, repeating charges and month-over-month changes. Runs on your own computer, so statements never leave it.
+- **[.github](https://github.com/Dinusanth12/.github)**: Shared reusable GitHub Actions workflows for Dinusanth12 projects.
 <!-- tools:end -->
 
 ### Where I've shipped
