@@ -216,7 +216,7 @@ def ensure_labels(token):
 def propose(plan, live, passed, token, log=print):
     ensure_labels(token)
     _, open_issues = api("GET", f"/repos/{REPO}/issues?labels={LABEL}&state=open&per_page=10", token=token)
-    open_issues = open_issues or []
+    open_issues = open_issues if isinstance(open_issues, list) else []
     if same(plan, live):
         for i in open_issues:
             api("POST", f"/repos/{REPO}/issues/{i['number']}/comments", {"body": "The live profile already matches this, so there is nothing to apply."}, token=token)
@@ -224,7 +224,8 @@ def propose(plan, live, passed, token, log=print):
         log("The live profile matches the plan.")
         return "live"
     _, skipped = api("GET", f"/repos/{REPO}/issues?labels={LABEL},skipped&state=closed&per_page=30", token=token)
-    if any((decode(i.get("body")) or {}).get("key") == plan_key(plan) for i in skipped or []):
+    skipped = skipped if isinstance(skipped, list) else []
+    if any((decode(i.get("body")) or {}).get("key") == plan_key(plan) for i in skipped):
         log("This exact plan was declined before; not proposing it again.")
         return "declined"
     body = render(plan, live, passed)
