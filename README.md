@@ -21,9 +21,9 @@ for Summer 2027 internships in software engineering, quant development and tradi
   hard way. [Play it](https://dinusanth12.github.io/orderbook-lab/)
 - **[Quant Backtester](https://github.com/Dinusanth12/quant-backtester)**: modular ETF and equity
   backtesting framework with plug-in strategies, config-driven runs and a full risk-analytics suite.
-- **[Options Trading Platform](https://github.com/Dinusanth12/enterprise-options-trading-platform)**:
-  Black-Scholes, binomial and Monte Carlo pricing with every Greek and 3D price surfaces, behind a FastAPI
-  backend, with 91 tests on the models.
+- **[Stock & ETF Risk Lab](https://github.com/Dinusanth12/enterprise-options-trading-platform)**: return,
+  volatility, worst fall, VaR, beta and correlation for any mix of stocks and ETFs, with a 12-month range
+  replayed from real past months.
 - **[World Cup 2026 Predictor](https://github.com/Dinusanth12/world-cup-2026-predictor)**: Elo,
   Dixon-Coles goal models and calibrated team signals, with walk-forward backtests.
 - **Market Radar** (private): a stock and ETF watcher on GitHub Actions that follows Berkshire Hathaway and
